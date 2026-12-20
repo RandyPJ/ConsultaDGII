@@ -13,7 +13,7 @@
     WindowStartupLocation="CenterScreen">
 
     <Window.Resources>
-        <!--  Estilo de Chip/Toggle para los RadioButton (ideal para touch)  -->
+
         <Style x:Key="GoogleChipRadio" TargetType="RadioButton">
             <Setter Property="Cursor" Value="Hand" />
             <Setter Property="FontSize" Value="15" />
@@ -49,7 +49,7 @@
             </Setter>
         </Style>
 
-        <!--  Estilo de Botón Principal Google (Pill Blue)  -->
+
         <Style x:Key="GooglePrimaryButton" TargetType="Button">
             <Setter Property="Cursor" Value="Hand" />
             <Setter Property="Background" Value="#1A73E8" />
@@ -115,7 +115,6 @@
             </Setter>
         </Style>
 
-        <!--  Botón circular de copiar por campo (touch-friendly)  -->
         <Style x:Key="CopyIconButton" TargetType="Button">
             <Setter Property="Cursor" Value="Hand" />
             <Setter Property="Width" Value="36" />
@@ -152,7 +151,7 @@
             </Setter>
         </Style>
 
-        <!--  Estilo de TextBox limpio dentro de la barra de búsqueda  -->
+
         <Style x:Key="GoogleSearchTextBox" TargetType="TextBox">
             <Setter Property="Background" Value="Transparent" />
             <Setter Property="BorderThickness" Value="0" />
@@ -164,7 +163,6 @@
             <Setter Property="FocusVisualStyle" Value="{x:Null}" />
         </Style>
 
-        <!--  TextBox de solo lectura copiable (parece TextBlock pero se puede seleccionar)  -->
         <Style x:Key="CopyableValue" TargetType="TextBox">
             <Setter Property="IsReadOnly" Value="True" />
             <Setter Property="Background" Value="Transparent" />
@@ -178,7 +176,7 @@
             <Setter Property="FocusVisualStyle" Value="{x:Null}" />
         </Style>
 
-        <!--  Etiqueta de campo  -->
+
         <Style x:Key="FieldLabel" TargetType="TextBlock">
             <Setter Property="FontSize" Value="12" />
             <Setter Property="FontWeight" Value="SemiBold" />
@@ -190,7 +188,7 @@
     <ScrollViewer VerticalScrollBarVisibility="Auto">
         <StackPanel MaxWidth="820" Margin="28,32,28,32">
 
-            <!--  ENCABEZADO ESTILO GOOGLE  -->
+
             <StackPanel Margin="0,0,0,22" HorizontalAlignment="Center">
                 <StackPanel HorizontalAlignment="Center" Orientation="Horizontal">
                     <TextBlock
@@ -247,7 +245,6 @@
                     Text="Verificación rápida de contribuyentes" />
             </StackPanel>
 
-            <!--  SELECTOR DE MODO  -->
             <StackPanel
                 Margin="0,0,0,16"
                 HorizontalAlignment="Center"
@@ -276,7 +273,6 @@
                 Foreground="#5F6368"
                 Text="RNC / Cédula:" />
 
-            <!--  BARRA DE BÚSQUEDA  -->
             <Border
                 Height="64"
                 Padding="16,0,9,0"
@@ -326,7 +322,7 @@
                 </Grid>
             </Border>
 
-            <!--  MENSAJES DE ESTADO / COPIADO  -->
+
             <StackPanel Margin="8,12,8,4">
                 <TextBlock
                     x:Name="TxtEstadoCarga"
@@ -353,7 +349,7 @@
                     Visibility="Collapsed" />
             </StackPanel>
 
-            <!--  TARJETA DE RESULTADOS COMPLETA Y COPIABLE  -->
+
             <Border
                 Margin="0,8,0,0"
                 Padding="28,24"
@@ -371,7 +367,7 @@
                 </Border.Effect>
 
                 <StackPanel>
-                    <!--  Cabecera con botón Copiar Todo  -->
+
                     <Grid Margin="0,0,0,14">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*" />
@@ -409,7 +405,6 @@
                             <RowDefinition Height="Auto" />
                         </Grid.RowDefinitions>
 
-                        <!--  1. RNC / Cédula  -->
                         <Grid
                             Grid.Row="0"
                             Grid.Column="0"
@@ -433,7 +428,7 @@
                                 Tag="{Binding ElementName=LblRnc, Path=Text}" />
                         </Grid>
 
-                        <!--  2. Estado  -->
+
                         <Grid
                             Grid.Row="0"
                             Grid.Column="1"
@@ -458,7 +453,6 @@
                                 Tag="{Binding ElementName=LblEstadoContribuyente, Path=Text}" />
                         </Grid>
 
-                        <!--  3. Razón Social  -->
                         <Grid
                             Grid.Row="1"
                             Grid.Column="0"
@@ -480,7 +474,7 @@
                                 Tag="{Binding ElementName=LblRazonSocial, Path=Text}" />
                         </Grid>
 
-                        <!--  4. Nombre Comercial  -->
+
                         <Grid
                             Grid.Row="2"
                             Grid.Column="0"
@@ -501,7 +495,6 @@
                                 Tag="{Binding ElementName=LblNombreComercial, Path=Text}" />
                         </Grid>
 
-                        <!--  5. Régimen de Pagos  -->
                         <Grid
                             Grid.Row="2"
                             Grid.Column="1"
@@ -522,7 +515,7 @@
                                 Tag="{Binding ElementName=LblRegimen, Path=Text}" />
                         </Grid>
 
-                        <!--  6. Actividad Económica  -->
+
                         <Grid
                             Grid.Row="3"
                             Grid.Column="0"
@@ -544,7 +537,6 @@
                                 Tag="{Binding ElementName=LblActividadEconomica, Path=Text}" />
                         </Grid>
 
-                        <!--  7. Categoría  -->
                         <Grid
                             Grid.Row="4"
                             Grid.Column="0"
