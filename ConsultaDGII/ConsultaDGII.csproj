@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows7.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
@@ -12,10 +12,6 @@
   <ItemGroup>
     <None Remove="logodgii.ico" />
     <None Remove="Resources\logodgii.png" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Content Include="Resources\logodgii.ico" />
   </ItemGroup>
 
   <ItemGroup>
